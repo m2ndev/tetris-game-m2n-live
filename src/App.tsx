@@ -17,12 +17,7 @@ function App() {
         color: '#fff'
       }}
     >
-      <TetrisGame
-        width={500}
-        height={500}
-        setting="on"
-        onScoreChange={(score, level) => console.log('Score:', score, 'Level:', level)}
-      />
+      <TetrisGame />
     </div>
   );
 }
